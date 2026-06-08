@@ -1,19 +1,39 @@
-<!-- C:\springbootdwima26reportes\demo\src\main\resources\templates\vista_reporte.html -->
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
-    <meta charset="UTF-8"></meta>
+    <meta charset="UTF-8" />
+    <title>Reporte</title>
+
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
         }
-        hr {
-            margin-bottom: 10px;
+
+        h1 {
+            text-align: center;
+        }
+
+        img {
+            margin-top: 20px;
         }
     </style>
 </head>
+
 <body>
-  <h1>OpenHTMLToPDF con Thymeleaf</h1>
-  <h2 th:text="${msg}"></h2>
+
+    <h1>OpenHTMLToPDF con Thymeleaf</h1>
+
+    <h2 th:text="${msg}">Hola</h2>
+
+    <hr />
+
+    <h2>Gráfico A + B + C = 100</h2>
+
+    <img
+        src="http://localhost:8080/graficos/grafico.png"
+        width="500"
+        alt="grafico"
+    />
+
 </body>
 </html>

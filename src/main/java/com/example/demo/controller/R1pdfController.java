@@ -1,5 +1,5 @@
 // C:\springbootdwima26reportes\demo\src\main\java\com\example\demo\controller\R1pdfController.java
-package com.example.demo;
+package com.example.demo.controller;
 
 import com.openhtmltopdf.pdfboxout.PdfRendererBuilder;
 import org.springframework.http.HttpHeaders;
